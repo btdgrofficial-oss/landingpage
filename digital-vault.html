@@ -1,0 +1,443 @@
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Vault – 350+ Courses, Themes & Software for Rs 399</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0b1a;--bg2:#110e22;--bg3:#1a1530;--bg4:#221d3a;
+  --purple:#7c3aed;--purple2:#6d28d9;--purple3:#5b21b6;
+  --purple-l:#a78bfa;--purple-xl:#ddd6fe;
+  --silver:#c0c8d8;--silver2:#e8eaf0;--gold:#f0c040;
+  --ep-green:#00c853;
+  --glow:rgba(124,58,237,0.35);--glow2:rgba(124,58,237,0.15);
+  --border:rgba(124,58,237,0.3);--border2:rgba(255,255,255,0.07);
+  --text:#eeeaf8;--text2:#9b92b8;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Rajdhani',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:200;background:rgba(13,11,26,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 5vw;display:flex;align-items:center;justify-content:space-between;height:66px;}
+.logo{font-family:'Orbitron',monospace;font-size:1.2rem;font-weight:900;color:var(--silver2);letter-spacing:2px;display:flex;align-items:center;gap:12px;text-shadow:0 0 20px var(--glow);}
+.logo svg{filter:drop-shadow(0 0 10px rgba(124,58,237,0.8));}
+.nav-pill{background:linear-gradient(135deg,var(--purple),var(--purple3));color:#fff;border:none;padding:9px 22px;border-radius:8px;font-family:'Rajdhani',sans-serif;font-weight:700;font-size:0.95rem;cursor:pointer;letter-spacing:0.5px;box-shadow:0 4px 20px var(--glow);transition:transform 0.15s,box-shadow 0.2s;}
+.nav-pill:hover{transform:translateY(-2px);box-shadow:0 8px 28px var(--glow);}
+
+/* HERO */
+.hero{position:relative;padding:90px 5vw 70px;text-align:center;overflow:hidden;}
+.orb1{position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:900px;height:900px;background:radial-gradient(circle,rgba(124,58,237,0.22) 0%,transparent 65%);pointer-events:none;}
+.orb2{position:absolute;bottom:-300px;left:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(109,40,217,0.15) 0%,transparent 65%);pointer-events:none;}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:100px;padding:7px 20px;font-size:0.8rem;font-weight:600;color:var(--purple-l);margin-bottom:30px;background:rgba(124,58,237,0.1);letter-spacing:1px;text-transform:uppercase;}
+.dot{width:8px;height:8px;background:var(--ep-green);border-radius:50%;animation:puls 2s infinite;}
+@keyframes puls{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(0,200,83,0.4)}50%{opacity:0.7;box-shadow:0 0 0 6px rgba(0,200,83,0)}}
+h1{font-family:'Orbitron',monospace;font-size:clamp(2rem,6vw,4.2rem);font-weight:900;line-height:1.12;letter-spacing:-1px;max-width:860px;margin:0 auto 22px;color:var(--silver2);text-shadow:0 0 40px rgba(124,58,237,0.5);}
+h1 .acc{background:linear-gradient(90deg,var(--purple-l),#c084fc,var(--purple-l));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero-sub{font-size:1.05rem;color:var(--text2);max-width:580px;margin:0 auto 48px;line-height:1.7;}
+.price-card{display:inline-flex;flex-direction:column;align-items:center;background:var(--bg3);border:1px solid var(--border);border-radius:24px;padding:32px 56px;margin-bottom:48px;position:relative;box-shadow:0 0 60px var(--glow2),inset 0 1px 0 rgba(255,255,255,0.08);}
+.ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--purple),var(--purple-l),var(--purple));background-size:200%;animation:shimmer 3s linear infinite;color:#fff;font-size:0.68rem;font-weight:700;letter-spacing:2px;padding:4px 18px;border-radius:100px;white-space:nowrap;}
+@keyframes shimmer{0%{background-position:0%}100%{background-position:200%}}
+.crossed{font-size:1rem;color:var(--text2);text-decoration:line-through;margin-bottom:4px;}
+.big-price{font-family:'Orbitron',monospace;font-size:4rem;font-weight:900;color:var(--silver2);text-shadow:0 0 30px rgba(124,58,237,0.6);line-height:1;letter-spacing:-2px;}
+.big-price sup{font-size:1.5rem;vertical-align:super;margin-right:3px;color:var(--purple-l);}
+.price-note{font-size:0.82rem;color:var(--text2);margin-top:8px;letter-spacing:0.5px;}
+.cta-main{display:inline-block;background:linear-gradient(135deg,var(--purple),#9333ea,var(--purple3));color:#fff;font-family:'Orbitron',monospace;font-weight:700;font-size:0.9rem;letter-spacing:1px;padding:16px 48px;border-radius:12px;border:none;cursor:pointer;text-decoration:none;box-shadow:0 8px 32px var(--glow);transition:transform 0.15s,box-shadow 0.2s;}
+.cta-main:hover{transform:translateY(-3px);box-shadow:0 14px 44px rgba(124,58,237,0.55);}
+
+/* STATS */
+.stats-bar{display:flex;flex-wrap:wrap;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--bg2);}
+.stat{flex:1;min-width:140px;padding:26px 16px;text-align:center;border-right:1px solid var(--border2);}
+.stat:last-child{border-right:none;}
+.stat-n{font-family:'Orbitron',monospace;font-size:1.9rem;font-weight:900;background:linear-gradient(135deg,var(--silver2),var(--purple-l));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;}
+.stat-l{font-size:0.73rem;color:var(--text2);margin-top:6px;text-transform:uppercase;letter-spacing:1px;font-weight:600;}
+
+/* SECTIONS */
+.sec{padding:80px 5vw;position:relative;}
+.sec-tag{display:inline-block;color:var(--purple-l);font-size:0.73rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px;border-left:3px solid var(--purple);padding-left:10px;}
+h2{font-family:'Orbitron',monospace;font-size:clamp(1.5rem,3.5vw,2.3rem);font-weight:900;letter-spacing:-0.5px;color:var(--silver2);margin-bottom:14px;text-shadow:0 0 30px rgba(124,58,237,0.3);}
+.sec-sub{color:var(--text2);font-size:1rem;max-width:540px;line-height:1.7;margin-bottom:52px;}
+
+/* INSTRUCTORS */
+.instr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:12px;}
+.icard{background:var(--bg3);border:1px solid var(--border2);border-radius:14px;padding:16px 8px 14px;text-align:center;transition:border-color 0.2s,transform 0.2s,box-shadow 0.2s;cursor:default;}
+.icard:hover{border-color:var(--border);transform:translateY(-4px);box-shadow:0 8px 28px var(--glow2);}
+.iav{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--bg4),var(--purple3));margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-family:'Orbitron',monospace;font-size:0.65rem;font-weight:900;color:var(--purple-l);border:1px solid var(--border);}
+.iname{font-size:0.7rem;font-weight:700;color:var(--silver);letter-spacing:0.3px;line-height:1.3;}
+
+/* FEATURES */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+.fcard{background:var(--bg3);border:1px solid var(--border2);border-radius:16px;padding:26px 22px;transition:border-color 0.2s,transform 0.2s,box-shadow 0.2s;position:relative;overflow:hidden;}
+.fcard::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--purple),transparent);opacity:0;transition:opacity 0.3s;}
+.fcard:hover{border-color:var(--border);transform:translateY(-3px);box-shadow:0 8px 30px var(--glow2);}
+.fcard:hover::before{opacity:1;}
+.fi{width:48px;height:48px;background:rgba(124,58,237,0.15);border:1px solid var(--border);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:16px;}
+.fcard h3{font-size:0.98rem;font-weight:700;margin-bottom:8px;color:var(--silver2);}
+.fcard p{font-size:0.85rem;color:var(--text2);line-height:1.6;}
+
+/* PILLS */
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px;}
+.pill{background:var(--bg3);border:1px solid var(--border2);border-radius:100px;padding:7px 16px;font-size:0.82rem;color:var(--text2);font-weight:500;transition:all 0.2s;cursor:default;}
+.pill:hover{border-color:var(--border);color:var(--purple-l);background:rgba(124,58,237,0.1);}
+
+/* STEPS */
+.steps-wrap{max-width:660px;margin:0 auto;}
+.step{display:flex;gap:22px;align-items:flex-start;padding:26px 0;border-bottom:1px solid var(--border2);}
+.step:last-child{border-bottom:none;}
+.snum{width:46px;height:46px;flex-shrink:0;border:1.5px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Orbitron',monospace;font-weight:900;font-size:0.9rem;background:rgba(124,58,237,0.1);color:var(--purple-l);box-shadow:0 0 16px var(--glow2);}
+.step h3{font-size:1rem;font-weight:700;color:var(--silver2);margin-bottom:6px;}
+.step p{font-size:0.87rem;color:var(--text2);line-height:1.6;}
+
+/* PAYMENT */
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;max-width:1040px;margin:0 auto;align-items:start;}
+@media(max-width:720px){.pay-grid{grid-template-columns:1fr;gap:36px;}}
+.ep-card{background:var(--bg3);border:1.5px solid rgba(0,200,83,0.35);border-radius:20px;padding:32px 28px;box-shadow:0 0 40px rgba(0,200,83,0.06);}
+.ep-head{display:flex;align-items:center;gap:14px;margin-bottom:26px;}
+.ep-ico{width:52px;height:52px;background:linear-gradient(135deg,#00c853,#00a843);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:0.62rem;color:#fff;text-align:center;line-height:1.3;letter-spacing:0.5px;}
+.ep-head h3{font-size:1.1rem;font-weight:700;color:var(--silver2);margin-bottom:3px;}
+.ep-head p{font-size:0.8rem;color:var(--text2);}
+.ep-numbox{background:rgba(0,200,83,0.08);border:1px solid rgba(0,200,83,0.25);border-radius:12px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;margin-bottom:22px;}
+.ep-lbl{font-size:0.76rem;color:var(--text2);margin-bottom:3px;}
+.ep-num{font-family:'Orbitron',monospace;font-size:1.15rem;font-weight:900;color:var(--ep-green);letter-spacing:1px;}
+.copy-btn{background:rgba(0,200,83,0.12);border:1px solid rgba(0,200,83,0.3);border-radius:8px;padding:7px 15px;font-size:0.78rem;color:var(--ep-green);cursor:pointer;font-family:'Rajdhani',sans-serif;font-weight:700;transition:background 0.2s;}
+.copy-btn:hover{background:rgba(0,200,83,0.22);}
+.psteps{list-style:none;}
+.psteps li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--border2);font-size:0.88rem;color:var(--text2);line-height:1.5;}
+.psteps li:last-child{border-bottom:none;}
+.psn{width:23px;height:23px;flex-shrink:0;background:rgba(124,58,237,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.72rem;font-weight:700;color:var(--purple-l);}
+.guar{margin-top:26px;background:var(--bg4);border:1px solid var(--border2);border-radius:14px;padding:18px 20px;display:flex;gap:14px;align-items:center;font-size:0.85rem;color:var(--text2);line-height:1.5;}
+.form-card{background:var(--bg3);border:1.5px solid var(--border);border-radius:20px;padding:32px 28px;box-shadow:0 0 40px var(--glow2);}
+label.lbl{display:block;font-size:0.8rem;color:var(--text2);margin-bottom:6px;font-weight:600;letter-spacing:0.4px;}
+input.inp,textarea.inp{width:100%;background:rgba(255,255,255,0.04);border:1px solid var(--border2);border-radius:10px;padding:13px 16px;font-family:'Rajdhani',sans-serif;font-size:0.95rem;color:var(--text);outline:none;margin-bottom:16px;resize:none;transition:border-color 0.2s,box-shadow 0.2s;}
+input.inp:focus,textarea.inp:focus{border-color:var(--purple);box-shadow:0 0 0 3px rgba(124,58,237,0.15);}
+input.inp::placeholder,textarea.inp::placeholder{color:rgba(155,146,184,0.35);}
+.sub-btn{width:100%;background:linear-gradient(135deg,var(--purple),#9333ea,var(--purple3));color:#fff;border:none;border-radius:12px;padding:15px;font-family:'Orbitron',monospace;font-weight:700;font-size:0.88rem;letter-spacing:1px;cursor:pointer;box-shadow:0 6px 24px var(--glow);transition:transform 0.15s,box-shadow 0.2s;}
+.sub-btn:hover{transform:translateY(-2px);box-shadow:0 10px 36px var(--glow);}
+.sub-btn:disabled{opacity:0.55;cursor:not-allowed;transform:none;}
+.suc-msg{display:none;margin-top:16px;background:rgba(0,200,83,0.08);border:1px solid rgba(0,200,83,0.3);border-radius:12px;padding:18px;font-size:0.88rem;color:#86efac;line-height:1.6;text-align:center;}
+.err-msg{display:none;margin-top:14px;background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.25);border-radius:10px;padding:14px;font-size:0.85rem;color:#fca5a5;line-height:1.5;}
+
+/* TESTI */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;}
+.tcard{background:var(--bg3);border:1px solid var(--border2);border-radius:16px;padding:22px;transition:border-color 0.2s,box-shadow 0.2s;}
+.tcard:hover{border-color:var(--border);box-shadow:0 6px 24px var(--glow2);}
+.stars{color:var(--gold);font-size:0.85rem;margin-bottom:12px;letter-spacing:2px;}
+.ttxt{font-size:0.88rem;color:var(--text2);line-height:1.65;margin-bottom:16px;}
+.tauth{display:flex;align-items:center;gap:10px;}
+.av{width:36px;height:36px;border-radius:50%;background:rgba(124,58,237,0.2);border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;color:var(--purple-l);font-family:'Orbitron',monospace;}
+.aname{font-size:0.88rem;font-weight:700;color:var(--silver);}
+.acity{font-size:0.76rem;color:var(--text2);}
+
+/* FAQ */
+.faq-wrap{max-width:700px;margin:0 auto;}
+.faq-item{border-bottom:1px solid var(--border2);}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-size:0.95rem;font-weight:600;cursor:pointer;transition:color 0.2s;color:var(--silver);}
+.faq-q:hover,.faq-q.open{color:var(--purple-l);}
+.arr{color:var(--text2);font-size:1.1rem;transition:transform 0.25s;}
+.faq-q.open .arr{transform:rotate(45deg);}
+.faq-a{display:none;font-size:0.87rem;color:var(--text2);line-height:1.7;padding-bottom:18px;}
+.faq-a.open{display:block;}
+
+/* MISC */
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--purple),transparent);border:none;opacity:0.4;}
+.center{text-align:center;}
+.final{text-align:center;padding:90px 5vw;background:radial-gradient(ellipse at center,rgba(124,58,237,0.18) 0%,transparent 70%),var(--bg);border-top:1px solid var(--border2);}
+footer{background:var(--bg2);border-top:1px solid var(--border2);padding:36px 5vw;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;font-size:0.83rem;color:var(--text2);}
+.flogo{font-family:'Orbitron',monospace;font-size:1.1rem;font-weight:900;color:var(--silver2);letter-spacing:2px;display:flex;align-items:center;gap:10px;text-shadow:0 0 20px var(--glow);}
+footer a{color:var(--text2);text-decoration:none;}
+footer a:hover{color:var(--purple-l);}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.hero>*{animation:fadeUp 0.7s ease both;}
+.hero .badge{animation-delay:0s;}
+.hero h1{animation-delay:0.1s;}
+.hero .hero-sub{animation-delay:0.18s;}
+.hero .price-card{animation-delay:0.26s;}
+.hero .cta-main{animation-delay:0.34s;}
+
+@media(max-width:600px){
+  .stat{border-right:none;border-bottom:1px solid var(--border2);}
+  .price-card{padding:24px 28px;}
+  .nav-pill{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <svg width="34" height="34" viewBox="0 0 48 48" fill="none">
+      <circle cx="24" cy="24" r="22" stroke="#7c3aed" stroke-width="2.5" fill="rgba(124,58,237,0.1)"/>
+      <circle cx="24" cy="24" r="8" stroke="#a78bfa" stroke-width="2" fill="rgba(124,58,237,0.2)"/>
+      <path d="M24 2L24 16M24 32L24 46M2 24L16 24M32 24L46 24" stroke="#c0c8d8" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M8 8L17 17M31 31L40 40M40 8L31 17M17 31L8 40" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    DIGITAL VAULT
+  </div>
+  <button class="nav-pill" onclick="document.getElementById('payment').scrollIntoView({behavior:'smooth'})">🔓 Get Bundle — Rs 399</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="orb1"></div>
+  <div class="orb2"></div>
+  <div style="position:relative;z-index:1;">
+    <div class="badge"><span class="dot"></span>Unlock the Tools · Master the Skills · Build Your Future</div>
+    <h1>Pakistan's Biggest<br><span class="acc">Digital Bundle</span><br>for Just Rs 399</h1>
+    <p class="hero-sub">350+ premium courses from top instructors, 130+ activated software, premium themes, plugins & templates — all in one vault. One payment, lifetime access.</p>
+    <div class="price-card">
+      <div class="ribbon">⚡ LIMITED TIME OFFER</div>
+      <div class="crossed">Worth 8+ Lac Rupees</div>
+      <div class="big-price"><sup>Rs</sup>399</div>
+      <div class="price-note">One-time payment · Lifetime access · Instant delivery</div>
+    </div>
+    <br>
+    <button class="cta-main" onclick="document.getElementById('payment').scrollIntoView({behavior:'smooth'})">🔓 GRAB THE BUNDLE NOW</button>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat"><div class="stat-n">350+</div><div class="stat-l">Premium Courses</div></div>
+  <div class="stat"><div class="stat-n">130+</div><div class="stat-l">Activated Software</div></div>
+  <div class="stat"><div class="stat-n">100+</div><div class="stat-l">Premium Themes</div></div>
+  <div class="stat"><div class="stat-n">8 Lac+</div><div class="stat-l">Real Worth</div></div>
+  <div class="stat"><div class="stat-n">Rs 399</div><div class="stat-l">Your Price</div></div>
+</div>
+
+<!-- INSTRUCTORS -->
+<section class="sec" style="background:var(--bg2);border-top:1px solid var(--border2);border-bottom:1px solid var(--border2);">
+  <div class="sec-tag">Top Instructors Included</div>
+  <h2>Learn From the Best</h2>
+  <p class="sec-sub">Courses from Pakistan's and the world's most followed educators — all in one vault.</p>
+  <div class="instr-grid">
+    <div class="icard"><div class="iav">IG</div><div class="iname">IMAN GADZHI</div></div>
+    <div class="icard"><div class="iav">SA</div><div class="iname">SHAHID ANWAR</div></div>
+    <div class="icard"><div class="iav">IDM</div><div class="iname">IDM PAKISTAN</div></div>
+    <div class="icard"><div class="iav">SHZ</div><div class="iname">SHEHZAD AHMAD</div></div>
+    <div class="icard"><div class="iav">DR</div><div class="iname">DHRUV RATHEE</div></div>
+    <div class="icard"><div class="iav">HBA</div><div class="iname">HBA SERVICES</div></div>
+    <div class="icard"><div class="iav">TR</div><div class="iname">TALHA REVIEWS</div></div>
+    <div class="icard"><div class="iav">IJ</div><div class="iname">IRFAN JUNEJO</div></div>
+    <div class="icard"><div class="iav">IB</div><div class="iname">ISMAIL BLOGGER</div></div>
+    <div class="icard"><div class="iav">GA</div><div class="iname">GHULAM ALI</div></div>
+    <div class="icard"><div class="iav">EN</div><div class="iname">ENABLERS</div></div>
+    <div class="icard"><div class="iav">DS</div><div class="iname">DANKASH SMM</div></div>
+    <div class="icard"><div class="iav">TN</div><div class="iname">TANVEER NADLA</div></div>
+    <div class="icard"><div class="iav">AA</div><div class="iname">ANAS ALI</div></div>
+    <div class="icard"><div class="iav">WZ</div><div class="iname">WAQAR ZAKA</div></div>
+    <div class="icard"><div class="iav">LW</div><div class="iname">LUQMAN WALAYAT</div></div>
+    <div class="icard"><div class="iav">SS</div><div class="iname">SHEIKH SAJAWAL</div></div>
+    <div class="icard"><div class="iav">KM</div><div class="iname">KASHIF MAJEED</div></div>
+    <div class="icard"><div class="iav">AC</div><div class="iname">APNA COLLEGE</div></div>
+    <div class="icard"><div class="iav">AT</div><div class="iname">ANDREW TATE</div></div>
+  </div>
+  <p style="margin-top:22px;font-size:0.82rem;color:var(--text2);text-align:center;">+ Many more instructors included in the vault</p>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="sec">
+  <div class="center">
+    <div class="sec-tag" style="border-left:none;">What's Inside</div>
+    <h2>Everything in One Vault</h2>
+    <p class="sec-sub" style="margin:0 auto 52px;">From learning to earning — this bundle has it all.</p>
+  </div>
+  <div class="feat-grid">
+    <div class="fcard"><div class="fi">🎓</div><h3>350+ Premium Courses</h3><p>Web dev, design, marketing, AI, freelancing, coding & more from top Pakistani and international instructors.</p></div>
+    <div class="fcard"><div class="fi">💻</div><h3>130+ Activated Software</h3><p>Paid and premium software, fully activated — design tools, productivity apps, developer utilities and more.</p></div>
+    <div class="fcard"><div class="fi">🎨</div><h3>Premium Themes</h3><p>WordPress themes, Shopify themes, landing page templates — all premium and ready to deploy.</p></div>
+    <div class="fcard"><div class="fi">🧩</div><h3>Premium Plugins</h3><p>Top WordPress plugins, page builders, SEO tools — normally costing thousands per year.</p></div>
+    <div class="fcard"><div class="fi">📋</div><h3>Premium Templates</h3><p>Canva Pro templates, pitch decks, resume designs, social media kits and much more.</p></div>
+    <div class="fcard"><div class="fi">👕</div><h3>T-Shirt Designs</h3><p>High-quality ready-to-sell t-shirt design files. Perfect for print-on-demand businesses.</p></div>
+    <div class="fcard"><div class="fi">⚡</div><h3>Instant Delivery</h3><p>After payment verification your full vault is sent directly to your email. Fast and reliable.</p></div>
+    <div class="fcard"><div class="fi">♾️</div><h3>Lifetime Access</h3><p>Pay once, keep everything forever. No renewals, no subscriptions, no surprises.</p></div>
+  </div>
+  <div class="pills">
+    <div class="pill">Web Development</div><div class="pill">Graphic Design</div><div class="pill">Video Editing</div>
+    <div class="pill">Digital Marketing</div><div class="pill">Freelancing</div><div class="pill">AI & ChatGPT</div>
+    <div class="pill">UI/UX Design</div><div class="pill">WordPress</div><div class="pill">Shopify & E-Commerce</div>
+    <div class="pill">SEO & Blogging</div><div class="pill">Python & Coding</div><div class="pill">Social Media Growth</div>
+    <div class="pill">MS Office & Excel</div><div class="pill">Data Science</div><div class="pill">Drop Shipping</div>
+    <div class="pill">Amazon FBA</div><div class="pill">Photography</div><div class="pill">+ Many More</div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- HOW IT WORKS -->
+<section class="sec" style="background:var(--bg2);">
+  <div class="center">
+    <div class="sec-tag" style="border-left:none;">Process</div>
+    <h2>How It Works</h2>
+    <p class="sec-sub" style="margin:0 auto 52px;">4 simple steps and you're in the vault.</p>
+  </div>
+  <div class="steps-wrap">
+    <div class="step"><div class="snum">01</div><div><h3>Send Rs 399 via Easypaisa</h3><p>Open Easypaisa app → Send Money → transfer exactly Rs 399 to our account number shown below.</p></div></div>
+    <div class="step"><div class="snum">02</div><div><h3>Save your Transaction ID</h3><p>After the transfer completes, copy the Transaction ID shown in your Easypaisa confirmation screen or SMS.</p></div></div>
+    <div class="step"><div class="snum">03</div><div><h3>Fill in the order form</h3><p>Scroll down, enter your name, email, Easypaisa number, and Transaction ID — then hit submit.</p></div></div>
+    <div class="step"><div class="snum">04</div><div><h3>Receive your vault access</h3><p>We verify your payment and deliver everything to your inbox — usually within a few hours. Welcome! 🎉</p></div></div>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section class="sec" id="payment">
+  <div class="center" style="margin-bottom:52px;">
+    <div class="sec-tag" style="border-left:none;">Checkout</div>
+    <h2>Complete Your Order</h2>
+    <p class="sec-sub" style="margin:0 auto 0;">Secure payment via Easypaisa — trusted by millions in Pakistan 🇵🇰</p>
+  </div>
+  <div class="pay-grid">
+    <!-- EP Info -->
+    <div>
+      <div class="ep-card">
+        <div class="ep-head">
+          <div class="ep-ico">EASY<br>PAISA</div>
+          <div><h3>Easypaisa Payment</h3><p>Send exactly <strong style="color:#86efac;">Rs 399</strong> to this number</p></div>
+        </div>
+        <div class="ep-numbox">
+          <div><div class="ep-lbl">Easypaisa Account Number</div><div class="ep-num" id="epNum">03083845220</div></div>
+          <button class="copy-btn" onclick="copyNum()">Copy</button>
+        </div>
+        <div style="font-size:0.8rem;color:var(--text2);line-height:1.6;">⚠️ Send <strong style="color:var(--text)">exactly Rs 399</strong>. Save your <strong style="color:var(--text)">Transaction ID</strong> — you'll need it in the form.</div>
+      </div>
+      <div style="margin-top:24px;">
+        <p style="font-size:0.8rem;font-weight:700;color:var(--purple-l);text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;">Step-by-step:</p>
+        <ul class="psteps">
+          <li><span class="psn">1</span>Easypaisa → Send Money → Enter account number above</li>
+          <li><span class="psn">2</span>Enter amount: <strong style="color:var(--text)">399 PKR</strong> → Confirm</li>
+          <li><span class="psn">3</span>Copy Transaction ID from confirmation screen</li>
+          <li><span class="psn">4</span>Fill the form → Submit → Await delivery ✅</li>
+        </ul>
+      </div>
+      <div class="guar"><span style="font-size:1.8rem;flex-shrink:0;">🛡️</span><div><strong style="color:var(--silver2);display:block;margin-bottom:4px;">Trusted by 1000+ customers in Pakistan</strong>Every order is manually verified. Any issue? We'll fix it immediately.</div></div>
+    </div>
+    <!-- Form -->
+    <div>
+      <div class="form-card">
+        <p style="font-size:1.1rem;font-weight:700;color:var(--silver2);margin-bottom:4px;">Order Confirmation Form</p>
+        <p style="font-size:0.8rem;color:var(--text2);margin-bottom:24px;">Fill in your details after completing the Easypaisa transfer</p>
+        <label class="lbl">Full Name *</label>
+        <input class="inp" type="text" id="fname" placeholder="Your full name">
+        <label class="lbl">Email Address *</label>
+        <input class="inp" type="email" id="femail" placeholder="example@gmail.com">
+        <label class="lbl">Easypaisa Number Used *</label>
+        <input class="inp" type="tel" id="fphone" placeholder="03012345678">
+        <label class="lbl">Transaction ID *</label>
+        <input class="inp" type="text" id="ftxn" placeholder="e.g. EP-1234567890">
+        <label class="lbl">Additional Notes (optional)</label>
+        <textarea class="inp" id="fnotes" rows="2" placeholder="Any message for us..."></textarea>
+        <button class="sub-btn" id="subBtn" onclick="submitOrder()"><span id="btnTxt">🔓 SUBMIT & UNLOCK ACCESS</span></button>
+        <div class="suc-msg" id="sucMsg">✅ <strong>Order received!</strong><br>We'll verify your payment and send your full vault access to your email shortly. Check inbox & spam folder within a few hours. Welcome to Digital Vault!</div>
+        <div class="err-msg" id="errMsg"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec" style="background:var(--bg2);border-top:1px solid var(--border2);">
+  <div class="center">
+    <div class="sec-tag" style="border-left:none;">Reviews</div>
+    <h2>What Customers Say</h2>
+    <p class="sec-sub" style="margin:0 auto 48px;">Real feedback from real buyers across Pakistan.</p>
+  </div>
+  <div class="tgrid">
+    <div class="tcard"><div class="stars">★★★★★</div><p class="ttxt">"Bhai honestly Rs 399 mein itna kuch? I got courses I was planning to buy for 5000+. Delivery was super fast and everything is legit. 100% recommend!"</p><div class="tauth"><div class="av">AK</div><div><div class="aname">Ahmed Khan</div><div class="acity">Karachi</div></div></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p class="ttxt">"Transaction ID system is smooth. Sent payment, filled the form and got access in 2 hours. Everything worked perfectly. Very satisfied with Digital Vault!"</p><div class="tauth"><div class="av">SR</div><div><div class="aname">Sara Rauf</div><div class="acity">Lahore</div></div></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p class="ttxt">"130+ activated software, WordPress themes, Canva templates — all in one go. Insane value. I use this daily for my freelance clients. Best purchase ever."</p><div class="tauth"><div class="av">MH</div><div><div class="aname">Muhammad Hassan</div><div class="acity">Islamabad</div></div></div></div>
+    <div class="tcard"><div class="stars">★★★★★</div><p class="ttxt">"Waqar Zaka, Irfan Junejo, Enablers — sab ke courses ek jagah. Aur sirf 399 mein. Mere liye toh yeh dream deal hai. Shukriya Digital Vault!"</p><div class="tauth"><div class="av">FN</div><div><div class="aname">Fatima Noor</div><div class="acity">Quetta</div></div></div></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec">
+  <div class="center">
+    <div class="sec-tag" style="border-left:none;">FAQ</div>
+    <h2>Common Questions</h2>
+    <p class="sec-sub" style="margin:0 auto 48px;">Everything you need to know before buying.</p>
+  </div>
+  <div class="faq-wrap">
+    <div class="faq-item"><div class="faq-q" onclick="faqToggle(this)">How long does delivery take after payment? <span class="arr">+</span></div><div class="faq-a">Usually within 1–4 hours during the day. If ordered at night it may take until morning. We verify every transaction manually for your security.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="faqToggle(this)">What exactly is included in the bundle? <span class="arr">+</span></div><div class="faq-a">350+ premium courses, 130+ activated software tools, premium WordPress & Shopify themes, premium plugins, Canva templates, t-shirt designs, and more — organized and sent to your email.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="faqToggle(this)">Is there a refund policy? <span class="arr">+</span></div><div class="faq-a">Due to the digital nature of the product, refunds are not offered after delivery. If you face any problem with your order, contact us and we'll resolve it immediately.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="faqToggle(this)">What if my Transaction ID is wrong or rejected? <span class="arr">+</span></div><div class="faq-a">We'll contact you at the email you provided to verify and fix it. Please enter the Transaction ID exactly as it appears in your Easypaisa confirmation screen or SMS.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="faqToggle(this)">Do I get updates when new content is added? <span class="arr">+</span></div><div class="faq-a">Yes! We regularly add new courses, software, and resources. All previous buyers get notified and receive updates at no extra cost.</div></div>
+    <div class="faq-item"><div class="faq-q" onclick="faqToggle(this)">Can I use this for business or clients? <span class="arr">+</span></div><div class="faq-a">The bundle is for personal use per purchase. Each purchase covers one user. The pricing is already the lowest possible to make it accessible to everyone in Pakistan.</div></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="final">
+  <h2>Ready to Unlock Everything?</h2>
+  <p style="color:var(--text2);font-size:1rem;max-width:500px;margin:12px auto 36px;line-height:1.7;">350+ courses · 130+ software · Premium themes, plugins & templates. One payment. Zero subscriptions.</p>
+  <div class="price-card" style="display:inline-flex;margin-bottom:32px;">
+    <div class="ribbon">⚡ LIMITED TIME OFFER</div>
+    <div class="crossed">Worth 8+ Lac Rupees</div>
+    <div class="big-price"><sup>Rs</sup>399</div>
+    <div class="price-note">One-time · Lifetime access · Instant delivery</div>
+  </div>
+  <br>
+  <button class="cta-main" onclick="document.getElementById('payment').scrollIntoView({behavior:'smooth'})">🔓 GRAB THE BUNDLE — Rs 399</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="flogo">
+    <svg width="26" height="26" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#7c3aed" stroke-width="2.5" fill="rgba(124,58,237,0.1)"/><circle cx="24" cy="24" r="8" stroke="#a78bfa" stroke-width="2" fill="rgba(124,58,237,0.2)"/><path d="M24 2L24 16M24 32L24 46M2 24L16 24M32 24L46 24" stroke="#c0c8d8" stroke-width="2.5" stroke-linecap="round"/><path d="M8 8L17 17M31 31L40 40M40 8L31 17M17 31L8 40" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/></svg>
+    DIGITAL VAULT
+  </div>
+  <div>Unlock the Tools · Master the Skills · Build Your Future 🇵🇰</div>
+  <div><a href="mailto:your@gmail.com">Contact Us</a></div>
+</footer>
+
+<script>
+  const EP_NUMBER = '03XX-XXXXXXX'; // ⚠️ Replace with your real Easypaisa number
+  const OWNER_EMAIL = 'your@gmail.com'; // ⚠️ Replace with your Gmail
+  document.getElementById('epNum').textContent = EP_NUMBER;
+
+  function copyNum(){
+    navigator.clipboard.writeText(EP_NUMBER.replace(/\D/g,''));
+    const b=document.querySelector('.copy-btn');
+    b.textContent='Copied!';setTimeout(()=>b.textContent='Copy',2200);
+  }
+
+  function faqToggle(el){
+    const a=el.nextElementSibling,o=el.classList.contains('open');
+    document.querySelectorAll('.faq-q').forEach(q=>{q.classList.remove('open');q.nextElementSibling.classList.remove('open');});
+    if(!o){el.classList.add('open');a.classList.add('open');}
+  }
+
+  async function submitOrder(){
+    const name=document.getElementById('fname').value.trim();
+    const email=document.getElementById('femail').value.trim();
+    const phone=document.getElementById('fphone').value.trim();
+    const txn=document.getElementById('ftxn').value.trim();
+    const notes=document.getElementById('fnotes').value.trim();
+    const btn=document.getElementById('subBtn');
+    const err=document.getElementById('errMsg');
+    const suc=document.getElementById('sucMsg');
+    err.style.display='none'; suc.style.display='none';
+    if(!name||!email||!phone||!txn){err.style.display='block';err.textContent='⚠️ Please fill in all required fields.';return;}
+    if(!/\S+@\S+\.\S+/.test(email)){err.style.display='block';err.textContent='⚠️ Please enter a valid email address.';return;}
+    btn.disabled=true;
+    document.getElementById('btnTxt').textContent='⏳ SENDING...';
+    // ⚠️ Replace with your Formspree endpoint: https://formspree.io (free)
+    const FORMSPREE='https://formspree.io/f/YOUR_FORM_ID';
+    try{
+      const res=await fetch(FORMSPREE,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:`🔐 Digital Vault Order — ${name}`,Name:name,Email:email,'Easypaisa Number':phone,'Transaction ID':txn,Notes:notes||'—',_replyto:email})});
+      if(res.ok){suc.style.display='block';['fname','femail','fphone','ftxn','fnotes'].forEach(id=>document.getElementById(id).value='');}
+      else throw new Error();
+    }catch{
+      const body=encodeURIComponent(`Digital Vault Order\n\nName: ${name}\nEmail: ${email}\nEasypaisa: ${phone}\nTransaction ID: ${txn}\nNotes: ${notes||'—'}`);
+      window.location.href=`mailto:${OWNER_EMAIL}?subject=${encodeURIComponent('Digital Vault Order — '+name)}&body=${body}`;
+      suc.style.display='block';
+    }
+    btn.disabled=false;
+    document.getElementById('btnTxt').textContent='🔓 SUBMIT & UNLOCK ACCESS';
+  }
+</script>
+</body>
+</html>
